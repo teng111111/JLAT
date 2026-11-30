@@ -1,5 +1,7 @@
 # JLAT
 
+[English](README.md) | [简体中文](README_zh-CN.md)
+
 Repository for:
 
 **Joint Auxiliary Learning of Local Place Discrimination and Transform-Guided Spatial Correspondence for Cross-View Geo-Localization**
@@ -12,10 +14,14 @@ Through a shared local adapter, JLAT jointly supervises cross-view place discrim
 
 ## Code Availability
 
-The code is being prepared for release.
+This repository currently provides the project overview and release plan. The implementation is being prepared for release upon acceptance.
 
-The implementation, training and evaluation scripts, and experiment configurations are planned for public release upon acceptance.
+The planned release includes the JLAT implementation, training and evaluation entry points, experiment configurations, and reproduction instructions. See the [repository layout and release plan](docs/REPOSITORY_LAYOUT.md) for the intended organization.
 
-## Updates
+## Repository Contents
 
-Paper links and release instructions will be added here when available.
+- [English overview](README.md)
+- [Chinese overview](README_zh-CN.md)
+- [Repository layout and release plan](docs/REPOSITORY_LAYOUT.md)
+
+Paper links, the code license, and detailed setup instructions will be added when available.
